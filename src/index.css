@@ -1,0 +1,23 @@
+@import 'tailwindcss';
+
+/* Design tokens from the Figma file */
+@theme {
+  --color-nitro: #e0e600;
+  --font-sans: 'Outfit Variable', sans-serif;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    @apply h-full overflow-hidden bg-black font-sans text-white antialiased;
+  }
+
+  button {
+    @apply cursor-pointer;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-nitro;
+  }
+}
